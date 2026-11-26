@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 8d8dfe97e75874f6887c5bd8b1fcd1909ccc2bca Garima <thegarimathakur@gmail.com> 1795692329 +0530	commit (initial): Configure MEDAXIS for Vercel deployment with serverless backend
+8d8dfe97e75874f6887c5bd8b1fcd1909ccc2bca 0000000000000000000000000000000000000000 Garima <thegarimathakur@gmail.com> 1795692347 +0530	Branch: renamed refs/heads/master to refs/heads/main
+0000000000000000000000000000000000000000 8d8dfe97e75874f6887c5bd8b1fcd1909ccc2bca Garima <thegarimathakur@gmail.com> 1795692347 +0530	Branch: renamed refs/heads/master to refs/heads/main
+8d8dfe97e75874f6887c5bd8b1fcd1909ccc2bca 141c3430802ae6f52f9fd73fefc9d2e87818edd2 Garima <thegarimathakur@gmail.com> 1795703435 +0530	commit: Auto-sync root index.html on startup, simplify routing
